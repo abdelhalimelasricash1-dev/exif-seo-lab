@@ -1,0 +1,88 @@
+import { CountryConfig } from '@/types';
+
+export const countryConfigs: Record<string, CountryConfig> = {
+  IT: {
+    code: 'IT',
+    name: 'Italy',
+    flag: '🇮🇹',
+    language: 'Italian',
+    searchEngine: 'google.it',
+    localKeywordStyle: 'Use formal Italian. Include compound words and specific regions.',
+    seoTips: 'Include city names like Roma, Milano, Napoli. Use formal Italian.',
+    gps: { lat: 41.9028, lng: 12.4964 },
+  },
+  SA: {
+    code: 'SA',
+    name: 'Saudi Arabia',
+    flag: '🇸🇦',
+    language: 'Arabic',
+    searchEngine: 'google.com.sa',
+    localKeywordStyle: 'Use MSA Arabic. Focus on modern terms and transliterations.',
+    seoTips: 'Use MSA Arabic. Include: الرياض، جدة، مكة. High mobile & voice search.',
+    gps: { lat: 24.7136, lng: 46.6753 },
+  },
+  MA: {
+    code: 'MA',
+    name: 'Morocco',
+    flag: '🇲🇦',
+    language: 'Arabic/French',
+    searchEngine: 'google.co.ma',
+    localKeywordStyle: 'Mix Arabic + French. Use Darija for local terms.',
+    seoTips: 'Mix Arabic + French keywords. Mention: Casablanca, Marrakech, Rabat.',
+    gps: { lat: 31.6295, lng: -7.9811 },
+  },
+  ES: {
+    code: 'ES',
+    name: 'Spain',
+    flag: '🇪🇸',
+    language: 'Spanish',
+    searchEngine: 'google.es',
+    localKeywordStyle: 'Use Castilian Spanish. Regional variations matter.',
+    seoTips: 'Include Madrid, Barcelona, Valencia. Regional differences matter.',
+    gps: { lat: 40.4168, lng: -3.7038 },
+  },
+  FR: {
+    code: 'FR',
+    name: 'France',
+    flag: '🇫🇷',
+    language: 'French',
+    searchEngine: 'google.fr',
+    localKeywordStyle: 'Formal French preferred. Use proper grammar and accents.',
+    seoTips: 'Formal French preferred. Include: Paris, Lyon, Marseille.',
+    gps: { lat: 48.8566, lng: 2.3522 },
+  },
+  US: {
+    code: 'US',
+    name: 'United States',
+    flag: '🇺🇸',
+    language: 'English',
+    searchEngine: 'google.com',
+    localKeywordStyle: 'Use American English. Long-tail keywords with local intent.',
+    seoTips: 'Use long-tail keywords. Include state + city combinations.',
+    gps: { lat: 37.0902, lng: -95.7129 },
+  },
+  DE: {
+    code: 'DE',
+    name: 'Germany',
+    flag: '🇩🇪',
+    language: 'German',
+    searchEngine: 'google.de',
+    localKeywordStyle: 'Use compound German words. Proper noun compounds work well.',
+    seoTips: 'Use compound German words. Include: Berlin, München, Hamburg.',
+    gps: { lat: 52.5200, lng: 13.4050 },
+  },
+  AE: {
+    code: 'AE',
+    name: 'UAE',
+    flag: '🇦🇪',
+    language: 'Arabic/English',
+    searchEngine: 'google.ae',
+    localKeywordStyle: 'Mix Arabic + English. Focus on luxury and business terms.',
+    seoTips: 'Mix Arabic + English. Include: Dubai, Abu Dhabi. Luxury market focus.',
+    gps: { lat: 25.2048, lng: 55.2708 },
+  },
+};
+
+export const getCountryConfig = (code: string): CountryConfig | undefined => {
+  return countryConfigs[code];
+};
